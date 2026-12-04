@@ -6,7 +6,7 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 👷 Check out what I'm currently working on
 
-- [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (1 day ago)
+- [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (today)
 - [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (2 days ago)
 - [shurco/tabtool](https://github.com/shurco/tabtool) - Free, open-source CSV/TSV editor for macOS, iOS, Windows, Linux and Android. Swift on Apple platforms, Rust elsewhere. Auto-detects encoding and delimiter, edits tables with undo/redo, opens multi-GB files via a memory-mapped index. No network, no analytics. (3 days ago)
 - [shurco/homebrew-tap](https://github.com/shurco/homebrew-tap) - 📚 shurco homebrew tap (3 days ago)
@@ -22,6 +22,8 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 🔨 My recent Pull Requests
 
+- [📚 docs: bump the quick start and examples to v1.1.0](https://github.com/werbot/werbot/pull/456) on [werbot/werbot](https://github.com/werbot/werbot) (today)
+- [Consistent list pages, numbered paging and new README](https://github.com/werbot/werbot/pull/455) on [werbot/werbot](https://github.com/werbot/werbot) (today)
 - [🧪 test(compat): run the new-kinds check only against a 0.x baseline](https://github.com/werbot/werbot/pull/454) on [werbot/werbot](https://github.com/werbot/werbot) (1 day ago)
 - [💥 feat!: split werbot into client and server binaries (v1.1.0)](https://github.com/werbot/werbot/pull/453) on [werbot/werbot](https://github.com/werbot/werbot) (1 day ago)
 
