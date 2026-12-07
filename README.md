@@ -6,11 +6,11 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 👷 Check out what I'm currently working on
 
-- [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (1 day ago)
-- [werbot/werbot-app](https://github.com/werbot/werbot-app) -  (2 days ago)
-- [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (4 days ago)
-- [shurco/tabtool](https://github.com/shurco/tabtool) - Free, open-source CSV/TSV editor for macOS, iOS, Windows, Linux and Android. Swift on Apple platforms, Rust elsewhere. Auto-detects encoding and delimiter, edits tables with undo/redo, opens multi-GB files via a memory-mapped index. No network, no analytics. (5 days ago)
-- [shurco/homebrew-tap](https://github.com/shurco/homebrew-tap) - 📚 shurco homebrew tap (5 days ago)
+- [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (2 days ago)
+- [werbot/werbot-app](https://github.com/werbot/werbot-app) -  (3 days ago)
+- [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (5 days ago)
+- [shurco/tabtool](https://github.com/shurco/tabtool) - Free, open-source CSV/TSV editor for macOS, iOS, Windows, Linux and Android. Swift on Apple platforms, Rust elsewhere. Auto-detects encoding and delimiter, edits tables with undo/redo, opens multi-GB files via a memory-mapped index. No network, no analytics. (6 days ago)
+- [shurco/homebrew-tap](https://github.com/shurco/homebrew-tap) - 📚 shurco homebrew tap (6 days ago)
 
 #### 🌱 My latest projects
 
@@ -22,10 +22,10 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 🔨 My recent Pull Requests
 
-- [Phase 4: enterprise add-ons](https://github.com/werbot/werbot/pull/461) on [werbot/werbot](https://github.com/werbot/werbot) (1 day ago)
-- [🧪 test(cluster): diagnose flaky Scenario15 placement (#457)](https://github.com/werbot/werbot/pull/460) on [werbot/werbot](https://github.com/werbot/werbot) (2 days ago)
-- [Release v1.1.1](https://github.com/werbot/werbot/pull/459) on [werbot/werbot](https://github.com/werbot/werbot) (2 days ago)
-- [JSON output and prompts in the werbot CLI for the tray app](https://github.com/werbot/werbot/pull/458) on [werbot/werbot](https://github.com/werbot/werbot) (2 days ago)
+- [Phase 4: enterprise add-ons](https://github.com/werbot/werbot/pull/461) on [werbot/werbot](https://github.com/werbot/werbot) (2 days ago)
+- [🧪 test(cluster): diagnose flaky Scenario15 placement (#457)](https://github.com/werbot/werbot/pull/460) on [werbot/werbot](https://github.com/werbot/werbot) (3 days ago)
+- [Release v1.1.1](https://github.com/werbot/werbot/pull/459) on [werbot/werbot](https://github.com/werbot/werbot) (3 days ago)
+- [JSON output and prompts in the werbot CLI for the tray app](https://github.com/werbot/werbot/pull/458) on [werbot/werbot](https://github.com/werbot/werbot) (3 days ago)
 
 #### 📓 Gists I wrote
 
@@ -34,11 +34,11 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### ⭐ Recent Stars
 
-- [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) - From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel. (today)
-- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work (1 day ago)
-- [wrong-nebula/forma](https://github.com/wrong-nebula/forma) - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server (2 days ago)
+- [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) - From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel. (1 day ago)
+- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work (2 days ago)
+- [wrong-nebula/forma](https://github.com/wrong-nebula/forma) - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server (3 days ago)
 - [iliyami/MacSai](https://github.com/iliyami/MacSai) - Mac Sai: the open-source Mac cleaner, optimizer, and malware scanner. A free, Apple-notarized alternative to CleanMyMac, built with Swift 6 and SwiftUI. (1 week ago)
-- [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) - 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&amp;CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF &amp; MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI &amp; 20&#43; platforms · 29 security domains · Apache 2.0 (1 week ago)
+- [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) - 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&amp;CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF &amp; MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI &amp; 20&#43; platforms · 29 security domains · Apache 2.0 (2 weeks ago)
 
 #### 💬 Feedback
 
