@@ -6,8 +6,8 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 👷 Check out what I'm currently working on
 
+- [werbot/werbot-app](https://github.com/werbot/werbot-app) -  (today)
 - [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (2 days ago)
-- [werbot/werbot-app](https://github.com/werbot/werbot-app) -  (3 days ago)
 - [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (5 days ago)
 - [shurco/tabtool](https://github.com/shurco/tabtool) - Free, open-source CSV/TSV editor for macOS, iOS, Windows, Linux and Android. Swift on Apple platforms, Rust elsewhere. Auto-detects encoding and delimiter, edits tables with undo/redo, opens multi-GB files via a memory-mapped index. No network, no analytics. (6 days ago)
 - [shurco/homebrew-tap](https://github.com/shurco/homebrew-tap) - 📚 shurco homebrew tap (6 days ago)
@@ -22,10 +22,9 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 🔨 My recent Pull Requests
 
+- [Add app updater, werbot CLI setup, and UI redesign](https://github.com/werbot/werbot-app/pull/1) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (today)
 - [Phase 4: enterprise add-ons](https://github.com/werbot/werbot/pull/461) on [werbot/werbot](https://github.com/werbot/werbot) (2 days ago)
 - [🧪 test(cluster): diagnose flaky Scenario15 placement (#457)](https://github.com/werbot/werbot/pull/460) on [werbot/werbot](https://github.com/werbot/werbot) (3 days ago)
-- [Release v1.1.1](https://github.com/werbot/werbot/pull/459) on [werbot/werbot](https://github.com/werbot/werbot) (3 days ago)
-- [JSON output and prompts in the werbot CLI for the tray app](https://github.com/werbot/werbot/pull/458) on [werbot/werbot](https://github.com/werbot/werbot) (3 days ago)
 
 #### 📓 Gists I wrote
 
