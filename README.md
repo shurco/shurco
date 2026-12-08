@@ -25,8 +25,6 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 - [👷 ci(release): fill the release description from git history](https://github.com/werbot/werbot-app/pull/6) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (1 day ago)
 - [🐛 fix(ci): point the MSI icon at the copied wix directory](https://github.com/werbot/werbot-app/pull/5) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (1 day ago)
 - [♻️ refactor: split oversized modules and remove duplication](https://github.com/werbot/werbot-app/pull/4) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (1 day ago)
-- [📚 docs(readme): add features list and app screenshots](https://github.com/werbot/werbot-app/pull/3) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (1 day ago)
-- [📚 docs(license): add MIT license file](https://github.com/werbot/werbot-app/pull/2) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (1 day ago)
 
 #### 📓 Gists I wrote
 
