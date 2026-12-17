@@ -22,8 +22,6 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 🔨 My recent Pull Requests
 
-- [Release v1.2.0: bump the quick start and examples](https://github.com/werbot/werbot/pull/463) on [werbot/werbot](https://github.com/werbot/werbot) (1 day ago)
-- [Trust the werbot-2026-1 license issuer key](https://github.com/werbot/werbot/pull/462) on [werbot/werbot](https://github.com/werbot/werbot) (1 day ago)
 
 #### 📓 Gists I wrote
 
