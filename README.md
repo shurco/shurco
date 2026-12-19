@@ -6,11 +6,11 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 👷 Check out what I'm currently working on
 
-- [werbot/werbot-app](https://github.com/werbot/werbot-app) - Tray app for macOS, Windows and Linux that wraps the werbot CLI: all your servers, resources and tunnels in one place (today)
-- [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (1 day ago)
-- [werbot/werbot-ee-releases](https://github.com/werbot/werbot-ee-releases) - Werbot Enterprise release archives, checksums and signatures (2 days ago)
-- [shurco/goXero](https://github.com/shurco/goXero) - 🏦 goXero is an open accounting backend inspired by Xero and designed for developers who need control over their accounting workflows instead of depending on a hosted SaaS product. (3 days ago)
-- [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (5 days ago)
+- [werbot/werbot-app](https://github.com/werbot/werbot-app) - Tray app for macOS, Windows and Linux that wraps the werbot CLI: all your servers, resources and tunnels in one place (1 day ago)
+- [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (2 days ago)
+- [werbot/werbot-ee-releases](https://github.com/werbot/werbot-ee-releases) - Werbot Enterprise release archives, checksums and signatures (3 days ago)
+- [shurco/goXero](https://github.com/shurco/goXero) - 🏦 goXero is an open accounting backend inspired by Xero and designed for developers who need control over their accounting workflows instead of depending on a hosted SaaS product. (4 days ago)
+- [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (6 days ago)
 
 #### 🌱 My latest projects
 
@@ -22,8 +22,8 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 🔨 My recent Pull Requests
 
-- [Improve tray search, terminal detection, and docs](https://github.com/werbot/werbot-app/pull/8) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (today)
-- [Add terminal selector, sessions, history and tunnel ports to tray app](https://github.com/werbot/werbot-app/pull/7) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (today)
+- [Improve tray search, terminal detection, and docs](https://github.com/werbot/werbot-app/pull/8) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (1 day ago)
+- [Add terminal selector, sessions, history and tunnel ports to tray app](https://github.com/werbot/werbot-app/pull/7) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (1 day ago)
 
 #### 📓 Gists I wrote
 
@@ -32,8 +32,8 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### ⭐ Recent Stars
 
-- [changkun/occamy](https://github.com/changkun/occamy) - 🖥️ a modern remote desktop proxy written in Go (2 days ago)
-- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings (4 days ago)
+- [changkun/occamy](https://github.com/changkun/occamy) - 🖥️ a modern remote desktop proxy written in Go (3 days ago)
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings (5 days ago)
 - [omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI) - Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone. (1 week ago)
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model. (1 week ago)
 - [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) - From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel. (1 week ago)
