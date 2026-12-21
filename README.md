@@ -23,8 +23,6 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 #### 🔨 My recent Pull Requests
 
 - [Add local HTTP MCP server mode](https://github.com/werbot/werbot-app/pull/9) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (2 days ago)
-- [Improve tray search, terminal detection, and docs](https://github.com/werbot/werbot-app/pull/8) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (3 days ago)
-- [Add terminal selector, sessions, history and tunnel ports to tray app](https://github.com/werbot/werbot-app/pull/7) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (3 days ago)
 
 #### 📓 Gists I wrote
 
