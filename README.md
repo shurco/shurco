@@ -22,7 +22,6 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 🔨 My recent Pull Requests
 
-- [Add local HTTP MCP server mode](https://github.com/werbot/werbot-app/pull/9) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (3 days ago)
 
 #### 📓 Gists I wrote
 
