@@ -6,8 +6,8 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 👷 Check out what I'm currently working on
 
-- [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (today)
 - [shurco/goSign](https://github.com/shurco/goSign) - ✍️ Sign documents without stress (today)
+- [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (today)
 - [werbot/werbot-app](https://github.com/werbot/werbot-app) - Tray app for macOS, Windows and Linux that wraps the werbot CLI: all your servers, resources and tunnels in one place (6 days ago)
 - [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (1 week ago)
 - [werbot/werbot-ee-releases](https://github.com/werbot/werbot-ee-releases) - Werbot Enterprise release archives, checksums and signatures (1 week ago)
@@ -22,6 +22,7 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 🔨 My recent Pull Requests
 
+- [Phase 1B: job queue, mail, encrypted secrets and limits](https://github.com/shurco/goSign/pull/359) on [shurco/goSign](https://github.com/shurco/goSign) (today)
 - [🐛 fix(tests): give the test database pool ten connections](https://github.com/shurco/goSign/pull/358) on [shurco/goSign](https://github.com/shurco/goSign) (today)
 - [✨ feat: phase 1A, organizations, rights and isolation](https://github.com/shurco/goSign/pull/357) on [shurco/goSign](https://github.com/shurco/goSign) (today)
 - [🐛 fix: phase 0, stop data loss and make a fresh install usable](https://github.com/shurco/goSign/pull/356) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
