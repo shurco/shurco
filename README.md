@@ -6,9 +6,9 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 👷 Check out what I'm currently working on
 
-- [shurco/goSign](https://github.com/shurco/goSign) - ✍️ Sign documents without stress (today)
-- [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (today)
-- [werbot/werbot-app](https://github.com/werbot/werbot-app) - Tray app for macOS, Windows and Linux that wraps the werbot CLI: all your servers, resources and tunnels in one place (6 days ago)
+- [shurco/goSign](https://github.com/shurco/goSign) - ✍️ Sign documents without stress (1 day ago)
+- [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (1 day ago)
+- [werbot/werbot-app](https://github.com/werbot/werbot-app) - Tray app for macOS, Windows and Linux that wraps the werbot CLI: all your servers, resources and tunnels in one place (1 week ago)
 - [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (1 week ago)
 - [werbot/werbot-ee-releases](https://github.com/werbot/werbot-ee-releases) - Werbot Enterprise release archives, checksums and signatures (1 week ago)
 
@@ -22,11 +22,11 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 🔨 My recent Pull Requests
 
-- [Phase 1B: job queue, mail, encrypted secrets and limits](https://github.com/shurco/goSign/pull/359) on [shurco/goSign](https://github.com/shurco/goSign) (today)
-- [🐛 fix(tests): give the test database pool ten connections](https://github.com/shurco/goSign/pull/358) on [shurco/goSign](https://github.com/shurco/goSign) (today)
-- [✨ feat: phase 1A, organizations, rights and isolation](https://github.com/shurco/goSign/pull/357) on [shurco/goSign](https://github.com/shurco/goSign) (today)
-- [🐛 fix: phase 0, stop data loss and make a fresh install usable](https://github.com/shurco/goSign/pull/356) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
-- [spdy: add option to set the header compression level](https://github.com/moby/spdystream/pull/113) on [moby/spdystream](https://github.com/moby/spdystream) (2 days ago)
+- [Phase 1B: job queue, mail, encrypted secrets and limits](https://github.com/shurco/goSign/pull/359) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
+- [🐛 fix(tests): give the test database pool ten connections](https://github.com/shurco/goSign/pull/358) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
+- [✨ feat: phase 1A, organizations, rights and isolation](https://github.com/shurco/goSign/pull/357) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
+- [🐛 fix: phase 0, stop data loss and make a fresh install usable](https://github.com/shurco/goSign/pull/356) on [shurco/goSign](https://github.com/shurco/goSign) (2 days ago)
+- [spdy: add option to set the header compression level](https://github.com/moby/spdystream/pull/113) on [moby/spdystream](https://github.com/moby/spdystream) (3 days ago)
 
 #### 📓 Gists I wrote
 
@@ -35,9 +35,9 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### ⭐ Recent Stars
 
-- [21ar/open-ui](https://github.com/21ar/open-ui) - A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers. (2 days ago)
-- [robbietilton/Compositor](https://github.com/robbietilton/Compositor) - The Photoshop alternative for Mac (5 days ago)
-- [mrdoob/three.js](https://github.com/mrdoob/three.js) - JavaScript 3D Library. (5 days ago)
+- [21ar/open-ui](https://github.com/21ar/open-ui) - A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers. (3 days ago)
+- [robbietilton/Compositor](https://github.com/robbietilton/Compositor) - The Photoshop alternative for Mac (6 days ago)
+- [mrdoob/three.js](https://github.com/mrdoob/three.js) - JavaScript 3D Library. (6 days ago)
 - [changkun/occamy](https://github.com/changkun/occamy) - 🖥️ a modern remote desktop proxy written in Go (1 week ago)
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings (1 week ago)
 
