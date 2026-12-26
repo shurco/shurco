@@ -26,7 +26,6 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 - [🐛 fix(tests): give the test database pool ten connections](https://github.com/shurco/goSign/pull/358) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
 - [✨ feat: phase 1A, organizations, rights and isolation](https://github.com/shurco/goSign/pull/357) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
 - [🐛 fix: phase 0, stop data loss and make a fresh install usable](https://github.com/shurco/goSign/pull/356) on [shurco/goSign](https://github.com/shurco/goSign) (2 days ago)
-- [spdy: add option to set the header compression level](https://github.com/moby/spdystream/pull/113) on [moby/spdystream](https://github.com/moby/spdystream) (3 days ago)
 
 #### 📓 Gists I wrote
 
@@ -35,11 +34,11 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### ⭐ Recent Stars
 
+- [pixilui/pixilui-icons](https://github.com/pixilui/pixilui-icons) - Animated icons for AI products. React, Vue, Svelte and SVG. CSS only. (today)
 - [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) - Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API (today)
 - [jo-duchan/tapflow](https://github.com/jo-duchan/tapflow) - Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent testing through MCP, and automated regression testing in CI. (today)
 - [21ar/open-ui](https://github.com/21ar/open-ui) - A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers. (3 days ago)
 - [robbietilton/Compositor](https://github.com/robbietilton/Compositor) - The Photoshop alternative for Mac (6 days ago)
-- [mrdoob/three.js](https://github.com/mrdoob/three.js) - JavaScript 3D Library. (6 days ago)
 
 #### 💬 Feedback
 
