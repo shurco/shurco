@@ -34,11 +34,11 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### ⭐ Recent Stars
 
+- [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) - Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language. (today)
 - [pixilui/pixilui-icons](https://github.com/pixilui/pixilui-icons) - Animated icons for AI products. React, Vue, Svelte and SVG. CSS only. (1 day ago)
 - [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) - Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API (1 day ago)
 - [jo-duchan/tapflow](https://github.com/jo-duchan/tapflow) - Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent testing through MCP, and automated regression testing in CI. (1 day ago)
 - [21ar/open-ui](https://github.com/21ar/open-ui) - A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers. (4 days ago)
-- [robbietilton/Compositor](https://github.com/robbietilton/Compositor) - The Photoshop alternative for Mac (1 week ago)
 
 #### 💬 Feedback
 
