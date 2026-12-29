@@ -23,9 +23,6 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 #### 🔨 My recent Pull Requests
 
 - [Phase 1B: job queue, mail, encrypted secrets and limits](https://github.com/shurco/goSign/pull/359) on [shurco/goSign](https://github.com/shurco/goSign) (4 days ago)
-- [🐛 fix(tests): give the test database pool ten connections](https://github.com/shurco/goSign/pull/358) on [shurco/goSign](https://github.com/shurco/goSign) (4 days ago)
-- [✨ feat: phase 1A, organizations, rights and isolation](https://github.com/shurco/goSign/pull/357) on [shurco/goSign](https://github.com/shurco/goSign) (4 days ago)
-- [🐛 fix: phase 0, stop data loss and make a fresh install usable](https://github.com/shurco/goSign/pull/356) on [shurco/goSign](https://github.com/shurco/goSign) (5 days ago)
 
 #### 📓 Gists I wrote
 
@@ -34,11 +31,11 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### ⭐ Recent Stars
 
+- [mysticaltech/terraform-hcloud-kube-hetzner](https://github.com/mysticaltech/terraform-hcloud-kube-hetzner) - Optimized and Maintenance-free Kubernetes on Hetzner Cloud in one command! (today)
 - [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) - Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language. (2 days ago)
 - [pixilui/pixilui-icons](https://github.com/pixilui/pixilui-icons) - Animated icons for AI products. React, Vue, Svelte and SVG. CSS only. (3 days ago)
 - [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) - Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API (3 days ago)
 - [jo-duchan/tapflow](https://github.com/jo-duchan/tapflow) - Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent testing through MCP, and automated regression testing in CI. (3 days ago)
-- [21ar/open-ui](https://github.com/21ar/open-ui) - A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers. (6 days ago)
 
 #### 💬 Feedback
 
