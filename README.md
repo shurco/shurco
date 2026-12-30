@@ -6,11 +6,11 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 👷 Check out what I'm currently working on
 
-- [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (3 days ago)
-- [shurco/goSign](https://github.com/shurco/goSign) - ✍️ Sign documents without stress (4 days ago)
+- [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (4 days ago)
+- [shurco/goSign](https://github.com/shurco/goSign) - ✍️ Sign documents without stress (5 days ago)
 - [werbot/werbot-app](https://github.com/werbot/werbot-app) - Tray app for macOS, Windows and Linux that wraps the werbot CLI: all your servers, resources and tunnels in one place (1 week ago)
 - [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (1 week ago)
-- [werbot/werbot-ee-releases](https://github.com/werbot/werbot-ee-releases) - Werbot Enterprise release archives, checksums and signatures (1 week ago)
+- [werbot/werbot-ee-releases](https://github.com/werbot/werbot-ee-releases) - Werbot Enterprise release archives, checksums and signatures (2 weeks ago)
 
 #### 🌱 My latest projects
 
@@ -22,7 +22,6 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 🔨 My recent Pull Requests
 
-- [Phase 1B: job queue, mail, encrypted secrets and limits](https://github.com/shurco/goSign/pull/359) on [shurco/goSign](https://github.com/shurco/goSign) (4 days ago)
 
 #### 📓 Gists I wrote
 
@@ -31,11 +30,11 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### ⭐ Recent Stars
 
-- [mysticaltech/terraform-hcloud-kube-hetzner](https://github.com/mysticaltech/terraform-hcloud-kube-hetzner) - Optimized and Maintenance-free Kubernetes on Hetzner Cloud in one command! (today)
-- [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) - Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language. (2 days ago)
-- [pixilui/pixilui-icons](https://github.com/pixilui/pixilui-icons) - Animated icons for AI products. React, Vue, Svelte and SVG. CSS only. (3 days ago)
-- [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) - Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API (3 days ago)
-- [jo-duchan/tapflow](https://github.com/jo-duchan/tapflow) - Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent testing through MCP, and automated regression testing in CI. (3 days ago)
+- [mysticaltech/terraform-hcloud-kube-hetzner](https://github.com/mysticaltech/terraform-hcloud-kube-hetzner) - Optimized and Maintenance-free Kubernetes on Hetzner Cloud in one command! (1 day ago)
+- [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) - Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language. (3 days ago)
+- [pixilui/pixilui-icons](https://github.com/pixilui/pixilui-icons) - Animated icons for AI products. React, Vue, Svelte and SVG. CSS only. (4 days ago)
+- [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) - Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API (4 days ago)
+- [jo-duchan/tapflow](https://github.com/jo-duchan/tapflow) - Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent testing through MCP, and automated regression testing in CI. (4 days ago)
 
 #### 💬 Feedback
 
