@@ -6,8 +6,8 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 👷 Check out what I'm currently working on
 
-- [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (1 day ago)
-- [shurco/goSign](https://github.com/shurco/goSign) - ✍️ Sign documents without stress (1 day ago)
+- [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (today)
+- [shurco/goSign](https://github.com/shurco/goSign) - ✍️ Sign documents without stress (today)
 - [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (5 days ago)
 - [werbot/werbot-app](https://github.com/werbot/werbot-app) - Tray app for macOS, Windows and Linux that wraps the werbot CLI: all your servers, resources and tunnels in one place (1 week ago)
 - [werbot/werbot-ee-releases](https://github.com/werbot/werbot-ee-releases) - Werbot Enterprise release archives, checksums and signatures (2 weeks ago)
@@ -22,10 +22,10 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 🔨 My recent Pull Requests
 
+- [✨ Show who signed a PDF, and check more kinds of signatures](https://github.com/shurco/goSign/pull/368) on [shurco/goSign](https://github.com/shurco/goSign) (today)
 - [Phase 1D: sealed PDFs, signature check and own file handling](https://github.com/shurco/goSign/pull/361) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
 - [fix(gateway): open sessions on the module rules of their snapshot](https://github.com/werbot/werbot/pull/468) on [werbot/werbot](https://github.com/werbot/werbot) (1 day ago)
 - [Repair tests that depend on timing](https://github.com/werbot/werbot/pull/467) on [werbot/werbot](https://github.com/werbot/werbot) (1 day ago)
-- [Release v1.3.0: web applications, Kubernetes, organizations and gateway packages](https://github.com/werbot/werbot/pull/466) on [werbot/werbot](https://github.com/werbot/werbot) (1 day ago)
 
 #### 📓 Gists I wrote
 
