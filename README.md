@@ -22,10 +22,8 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 🔨 My recent Pull Requests
 
+- [Phase 2A: new design of the cabinet](https://github.com/shurco/goSign/pull/369) on [shurco/goSign](https://github.com/shurco/goSign) (today)
 - [✨ Show who signed a PDF, and check more kinds of signatures](https://github.com/shurco/goSign/pull/368) on [shurco/goSign](https://github.com/shurco/goSign) (today)
-- [Phase 1D: sealed PDFs, signature check and own file handling](https://github.com/shurco/goSign/pull/361) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
-- [fix(gateway): open sessions on the module rules of their snapshot](https://github.com/werbot/werbot/pull/468) on [werbot/werbot](https://github.com/werbot/werbot) (1 day ago)
-- [Repair tests that depend on timing](https://github.com/werbot/werbot/pull/467) on [werbot/werbot](https://github.com/werbot/werbot) (1 day ago)
 
 #### 📓 Gists I wrote
 
