@@ -22,8 +22,8 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 🔨 My recent Pull Requests
 
+- [Plans 2B and 2C: new editor, sending, signing and verification](https://github.com/shurco/goSign/pull/370) on [shurco/goSign](https://github.com/shurco/goSign) (today)
 - [Phase 2A: new design of the cabinet](https://github.com/shurco/goSign/pull/369) on [shurco/goSign](https://github.com/shurco/goSign) (today)
-- [✨ Show who signed a PDF, and check more kinds of signatures](https://github.com/shurco/goSign/pull/368) on [shurco/goSign](https://github.com/shurco/goSign) (today)
 
 #### 📓 Gists I wrote
 
