@@ -6,8 +6,8 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 👷 Check out what I'm currently working on
 
-- [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (1 day ago)
-- [shurco/goSign](https://github.com/shurco/goSign) - ✍️ Sign documents without stress (1 day ago)
+- [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (today)
+- [shurco/goSign](https://github.com/shurco/goSign) - ✍️ Sign documents without stress (today)
 - [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (6 days ago)
 - [werbot/werbot-app](https://github.com/werbot/werbot-app) - Tray app for macOS, Windows and Linux that wraps the werbot CLI: all your servers, resources and tunnels in one place (1 week ago)
 - [werbot/werbot-ee-releases](https://github.com/werbot/werbot-ee-releases) - Werbot Enterprise release archives, checksums and signatures (2 weeks ago)
@@ -22,8 +22,9 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 🔨 My recent Pull Requests
 
-- [Plans 2B and 2C: new editor, sending, signing and verification](https://github.com/shurco/goSign/pull/370) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
-- [Phase 2A: new design of the cabinet](https://github.com/shurco/goSign/pull/369) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
+- [feat: fields from PDF forms and text tags (plan 3C, part 1)](https://github.com/shurco/goSign/pull/372) on [shurco/goSign](https://github.com/shurco/goSign) (today)
+- [📚 docs(enterprise): call the program werbot-server-ee](https://github.com/werbot/werbot/pull/470) on [werbot/werbot](https://github.com/werbot/werbot) (today)
+- [feat: phase 3A, API, automation and embedding](https://github.com/shurco/goSign/pull/371) on [shurco/goSign](https://github.com/shurco/goSign) (today)
 
 #### 📓 Gists I wrote
 
