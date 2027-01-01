@@ -8,8 +8,8 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 - [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (today)
 - [shurco/goSign](https://github.com/shurco/goSign) - ✍️ Sign documents without stress (today)
+- [werbot/werbot-app](https://github.com/werbot/werbot-app) - Tray app for macOS, Windows and Linux that wraps the werbot CLI: all your servers, resources and tunnels in one place (today)
 - [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (6 days ago)
-- [werbot/werbot-app](https://github.com/werbot/werbot-app) - Tray app for macOS, Windows and Linux that wraps the werbot CLI: all your servers, resources and tunnels in one place (1 week ago)
 - [werbot/werbot-ee-releases](https://github.com/werbot/werbot-ee-releases) - Werbot Enterprise release archives, checksums and signatures (2 weeks ago)
 
 #### 🌱 My latest projects
@@ -22,9 +22,11 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 🔨 My recent Pull Requests
 
-- [feat: fields from PDF forms and text tags (plan 3C, part 1)](https://github.com/shurco/goSign/pull/372) on [shurco/goSign](https://github.com/shurco/goSign) (today)
-- [📚 docs(enterprise): call the program werbot-server-ee](https://github.com/werbot/werbot/pull/470) on [werbot/werbot](https://github.com/werbot/werbot) (today)
-- [feat: phase 3A, API, automation and embedding](https://github.com/shurco/goSign/pull/371) on [shurco/goSign](https://github.com/shurco/goSign) (today)
+- [♻️ refactor: rename goSign to Firmisto](https://github.com/shurco/goSign/pull/376) on [shurco/goSign](https://github.com/shurco/goSign) (today)
+- [feat: one image, first start, backup and upgrade (plan 3C, part 2)](https://github.com/shurco/goSign/pull/375) on [shurco/goSign](https://github.com/shurco/goSign) (today)
+- [ci: keep the Go tests inside their time limit](https://github.com/shurco/goSign/pull/374) on [shurco/goSign](https://github.com/shurco/goSign) (today)
+- [Add organizations, web and kubectl login actions for werbot 1.3](https://github.com/werbot/werbot-app/pull/10) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (today)
+- [feat: phase 3B, roles, brand, sign-in and sessions](https://github.com/shurco/goSign/pull/373) on [shurco/goSign](https://github.com/shurco/goSign) (today)
 
 #### 📓 Gists I wrote
 
