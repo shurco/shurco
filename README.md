@@ -6,10 +6,10 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 👷 Check out what I'm currently working on
 
-- [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (today)
-- [shurco/goSign](https://github.com/shurco/goSign) - ✍️ Sign documents without stress (today)
-- [werbot/werbot-app](https://github.com/werbot/werbot-app) - Tray app for macOS, Windows and Linux that wraps the werbot CLI: all your servers, resources and tunnels in one place (today)
-- [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (6 days ago)
+- [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (1 day ago)
+- [shurco/goSign](https://github.com/shurco/goSign) - ✍️ Sign documents without stress (1 day ago)
+- [werbot/werbot-app](https://github.com/werbot/werbot-app) - Tray app for macOS, Windows and Linux that wraps the werbot CLI: all your servers, resources and tunnels in one place (1 day ago)
+- [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (1 week ago)
 - [werbot/werbot-ee-releases](https://github.com/werbot/werbot-ee-releases) - Werbot Enterprise release archives, checksums and signatures (2 weeks ago)
 
 #### 🌱 My latest projects
@@ -22,11 +22,11 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 🔨 My recent Pull Requests
 
-- [♻️ refactor: rename goSign to Firmisto](https://github.com/shurco/goSign/pull/376) on [shurco/goSign](https://github.com/shurco/goSign) (today)
-- [feat: one image, first start, backup and upgrade (plan 3C, part 2)](https://github.com/shurco/goSign/pull/375) on [shurco/goSign](https://github.com/shurco/goSign) (today)
-- [ci: keep the Go tests inside their time limit](https://github.com/shurco/goSign/pull/374) on [shurco/goSign](https://github.com/shurco/goSign) (today)
-- [Add organizations, web and kubectl login actions for werbot 1.3](https://github.com/werbot/werbot-app/pull/10) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (today)
-- [feat: phase 3B, roles, brand, sign-in and sessions](https://github.com/shurco/goSign/pull/373) on [shurco/goSign](https://github.com/shurco/goSign) (today)
+- [♻️ refactor: rename goSign to Firmisto](https://github.com/shurco/goSign/pull/376) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
+- [feat: one image, first start, backup and upgrade (plan 3C, part 2)](https://github.com/shurco/goSign/pull/375) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
+- [ci: keep the Go tests inside their time limit](https://github.com/shurco/goSign/pull/374) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
+- [Add organizations, web and kubectl login actions for werbot 1.3](https://github.com/werbot/werbot-app/pull/10) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (1 day ago)
+- [feat: phase 3B, roles, brand, sign-in and sessions](https://github.com/shurco/goSign/pull/373) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
 
 #### 📓 Gists I wrote
 
@@ -35,11 +35,11 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### ⭐ Recent Stars
 
-- [mysticaltech/terraform-hcloud-kube-hetzner](https://github.com/mysticaltech/terraform-hcloud-kube-hetzner) - Optimized and Maintenance-free Kubernetes on Hetzner Cloud in one command! (3 days ago)
-- [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) - Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language. (5 days ago)
-- [pixilui/pixilui-icons](https://github.com/pixilui/pixilui-icons) - Animated icons for AI products. React, Vue, Svelte and SVG. CSS only. (6 days ago)
-- [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) - Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API (6 days ago)
-- [jo-duchan/tapflow](https://github.com/jo-duchan/tapflow) - Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent testing through MCP, and automated regression testing in CI. (6 days ago)
+- [mysticaltech/terraform-hcloud-kube-hetzner](https://github.com/mysticaltech/terraform-hcloud-kube-hetzner) - Optimized and Maintenance-free Kubernetes on Hetzner Cloud in one command! (4 days ago)
+- [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) - Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language. (6 days ago)
+- [pixilui/pixilui-icons](https://github.com/pixilui/pixilui-icons) - Animated icons for AI products. React, Vue, Svelte and SVG. CSS only. (1 week ago)
+- [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) - Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API (1 week ago)
+- [jo-duchan/tapflow](https://github.com/jo-duchan/tapflow) - Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent testing through MCP, and automated regression testing in CI. (1 week ago)
 
 #### 💬 Feedback
 
