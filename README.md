@@ -6,8 +6,8 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 👷 Check out what I'm currently working on
 
+- [shurco/firmisto](https://github.com/shurco/firmisto) - ✍️ Sign documents without stress (today)
 - [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (1 day ago)
-- [shurco/goSign](https://github.com/shurco/goSign) - ✍️ Sign documents without stress (1 day ago)
 - [werbot/werbot-app](https://github.com/werbot/werbot-app) - Tray app for macOS, Windows and Linux that wraps the werbot CLI: all your servers, resources and tunnels in one place (1 day ago)
 - [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (1 week ago)
 - [werbot/werbot-ee-releases](https://github.com/werbot/werbot-ee-releases) - Werbot Enterprise release archives, checksums and signatures (2 weeks ago)
@@ -16,17 +16,17 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 - [shurco/tabtool](https://github.com/shurco/tabtool) - Free, open-source CSV/TSV editor for macOS, iOS, Windows, Linux and Android. Swift on Apple platforms, Rust elsewhere. Auto-detects encoding and delimiter, edits tables with undo/redo, opens multi-GB files via a memory-mapped index. No network, no analytics.
 - [shurco/goXero](https://github.com/shurco/goXero) - 🏦 goXero is an open accounting backend inspired by Xero and designed for developers who need control over their accounting workflows instead of depending on a hosted SaaS product.
-- [shurco/goSign](https://github.com/shurco/goSign) - ✍️ Sign documents without stress
+- [shurco/firmisto](https://github.com/shurco/firmisto) - ✍️ Sign documents without stress
 - [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support
 - [shurco/.github](https://github.com/shurco/.github) - ⚙️ Github repos setting
 
 #### 🔨 My recent Pull Requests
 
-- [♻️ refactor: rename goSign to Firmisto](https://github.com/shurco/goSign/pull/376) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
-- [feat: one image, first start, backup and upgrade (plan 3C, part 2)](https://github.com/shurco/goSign/pull/375) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
-- [ci: keep the Go tests inside their time limit](https://github.com/shurco/goSign/pull/374) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
-- [Add organizations, web and kubectl login actions for werbot 1.3](https://github.com/werbot/werbot-app/pull/10) on [werbot/werbot-app](https://github.com/werbot/werbot-app) (1 day ago)
-- [feat: phase 3B, roles, brand, sign-in and sessions](https://github.com/shurco/goSign/pull/373) on [shurco/goSign](https://github.com/shurco/goSign) (1 day ago)
+- [📚 docs: AGPL licence, contribution rules, provenance and privacy](https://github.com/shurco/firmisto/pull/378) on [shurco/firmisto](https://github.com/shurco/firmisto) (today)
+- [♻️ refactor(db): our own baseline schema and field model](https://github.com/shurco/firmisto/pull/377) on [shurco/firmisto](https://github.com/shurco/firmisto) (today)
+- [♻️ refactor: rename goSign to Firmisto](https://github.com/shurco/firmisto/pull/376) on [shurco/firmisto](https://github.com/shurco/firmisto) (1 day ago)
+- [feat: one image, first start, backup and upgrade (plan 3C, part 2)](https://github.com/shurco/firmisto/pull/375) on [shurco/firmisto](https://github.com/shurco/firmisto) (1 day ago)
+- [ci: keep the Go tests inside their time limit](https://github.com/shurco/firmisto/pull/374) on [shurco/firmisto](https://github.com/shurco/firmisto) (1 day ago)
 
 #### 📓 Gists I wrote
 
