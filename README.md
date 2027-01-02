@@ -6,8 +6,8 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 👷 Check out what I'm currently working on
 
+- [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (today)
 - [shurco/firmisto](https://github.com/shurco/firmisto) - ✍️ Self-hosted PDF signing: send a link, get back a signed and sealed PDF. Written in Go and SvelteKit. (today)
-- [werbot/werbot](https://github.com/werbot/werbot) - 🔑 Open-source access gateway that authorizes every command from people and AI agents to servers and databases, records every session, and never hands out a password. Self-hosted, with SSO, MFA, just-in-time access and MCP. (1 day ago)
 - [werbot/werbot-app](https://github.com/werbot/werbot-app) - Tray app for macOS, Windows and Linux that wraps the werbot CLI: all your servers, resources and tunnels in one place (1 day ago)
 - [shurco/mycart](https://github.com/shurco/mycart) - 🛒 myCart - shopping cart in 1 file with card and cryptocurrency payment support (1 week ago)
 - [werbot/werbot-ee-releases](https://github.com/werbot/werbot-ee-releases) - Werbot Enterprise release archives, checksums and signatures (2 weeks ago)
@@ -22,6 +22,8 @@ I'm Dmitry, an open-source enthusiast, and avid contributor. I'm the author of W
 
 #### 🔨 My recent Pull Requests
 
+- [Repair tests that depend on timing](https://github.com/werbot/werbot/pull/472) on [werbot/werbot](https://github.com/werbot/werbot) (today)
+- [Small findings before 1.0](https://github.com/shurco/firmisto/pull/383) on [shurco/firmisto](https://github.com/shurco/firmisto) (today)
 
 #### 📓 Gists I wrote
 
